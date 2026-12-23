@@ -1,0 +1,127 @@
+/* Tokens */
+
+@theme inline {
+  --breakpoint-m: 735.0px;
+  --breakpoint-l: 1069.0px;
+
+  --color-i-text: var(--i-text);
+  --color-i-background: var(--i-background);
+  --color-i-primary: var(--i-primary);
+  --color-i-foreground: var(--i-foreground);
+  --color-i-secondary: var(--i-secondary);
+  --color-i-translucent: var(--i-translucent);
+  --color-i-accent: var(--i-accent);
+
+  --font-i: "SF Pro", system-ui, sans-serif;
+}
+
+@custom-variant defined (&:defined);
+
+/* Font */
+
+@font-face {
+  font-family: "SF Pro";
+  src: url("./sf.woff2") format("woff2");
+  font-weight: 1 1000;
+  font-display: swap;
+}
+
+/* Themes */
+
+@utility i-light {
+  color-scheme: light;
+
+  --i-text: rgb(30 30 30);
+  --i-background: rgb(255 255 255);
+  --i-primary: rgb(0 115 225);
+  --i-foreground: rgb(245 245 245);
+  --i-secondary: rgb(245 245 245);
+  --i-translucent: rgb(from var(--i-secondary) r g b / 80%);
+  --i-accent: rgb(0 100 205);
+}
+
+@utility i-dark {
+  color-scheme: dark;
+
+  --i-text: rgb(245 245 245);
+  --i-background: rgb(0 0 0);
+  --i-primary: rgb(0 115 225);
+  --i-foreground: rgb(245 245 245);
+  --i-secondary: rgb(30 30 30);
+  --i-translucent: rgb(from var(--i-secondary) r g b / 80%);
+  --i-accent: rgb(40 150 255);
+}
+
+/* Typography */
+
+@utility text-i-title {
+  font-size: 50.0px;
+  font-weight: 600;
+  line-height: calc(1.0em + 5.0px);
+  letter-spacing: -0.005em;
+
+  @variant m {
+    font-size: 65.0px;
+    letter-spacing: -0.010em;
+  }
+
+  @variant l {
+    font-size: 80.0px;
+    letter-spacing: -0.015em;
+  }
+}
+
+@utility text-i-heading {
+  font-size: 30.0px;
+  font-weight: 600;
+  line-height: calc(1.0em + 5.0px);
+  letter-spacing: 0.005em;
+
+  @variant m {
+    font-size: 40.0px;
+    letter-spacing: 0.000em;
+  }
+
+  @variant l {
+    font-size: 50.0px;
+    letter-spacing: -0.005em;
+  }
+}
+
+@utility text-i-subheading {
+  font-size: 20.0px;
+  font-weight: 600;
+  line-height: calc(1.0em + 5.0px);
+  letter-spacing: 0.010em;
+
+  @variant m {
+    font-size: 25.0px;
+    letter-spacing: 0.010em;
+  }
+
+  @variant l {
+    font-size: 30.0px;
+    letter-spacing: 0.005em;
+  }
+}
+
+@utility text-i-body {
+  font-size: 17.5px;
+  font-weight: 400;
+  line-height: 25.0px;
+  letter-spacing: -0.020em;
+}
+
+@utility text-i-caption {
+  font-size: 15.0px;
+  font-weight: 400;
+  line-height: 20.0px;
+  letter-spacing: -0.020em;
+}
+
+@utility text-i-footnote {
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 15.0px;
+  letter-spacing: -0.010em;
+}
